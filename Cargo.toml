@@ -48,7 +48,7 @@ std = []
 nightly = []
 
 [dependencies]
-twox-hash = { git= "https://github.com/tisonkun/twox-hash", branch = "rand-010", default-features = false, features = ["xxhash32"], optional = true }
+twox-hash = { git= "https://github.com/ludea/twox-hash", branch = "rand-010", default-features = false, features = ["xxhash32"], optional = true }
 
 [profile.bench]
 codegen-units = 1
